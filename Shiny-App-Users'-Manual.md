@@ -28,7 +28,7 @@ the hope that they can find even more art works that appeal to them.
 We uploaded a dataset to the shinyApp beforehand that contained the names of the images we are
 working with and grouping variables pertaining to them, including the type, the primary color,
 and the style of the images. The first variable was borrowed from the WCMA metadata, and the
-latter two variables were created by us. Check out to see more details on how we clustered the images by their primary color and style. 
+latter two variables were created by us. [See more details on how we clustered the images by their primary color and style](https://github.com/Yolanda128/wcma_digital_collection.wiki.git). 
 
 ### Style
 In order to determine the style of an image, we decided to look at three features related to the
