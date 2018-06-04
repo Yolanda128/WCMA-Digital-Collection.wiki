@@ -4,8 +4,7 @@ and mediums, and, thanks toWCMA’s Mellon Digital Project, images of the pieces
 have been digitally uploaded to the internet, allowing students, faculty, researches, artists, and
 many others to easily access metadata and thumbnail images for the entire WCMA collection.
 However, for the average appreciator of art, it may be difficult to look through the large collection
-for the pieces that they like. Therefore, our goal for this project is to design an application on
-Shiny that allows the user to specify their preferences (color,style, type) after which the shinyApp
+for the pieces that they like. Therefore, our goal for creating this shiny App is to design a tool that allows the user to specify their preferences (color,style, type) after which the shinyApp
 would give them recommendations from the WCMA collection based on their preferences. This
 way, a user can ideally identify the pieces that they like without having to look through the entire
 collection.
@@ -28,8 +27,9 @@ the hope that they can find even more art works that appeal to them.
 ## Behind the Scenes
 We uploaded a dataset to the shinyApp beforehand that contained the names of the images we are
 working with and grouping variables pertaining to them, including the type, the primary color,
-and the “style” of the images. The first variable was borrowed from the WCMA metadata, and the
-latter two variables were created by us.
+and the style of the images. The first variable was borrowed from the WCMA metadata, and the
+latter two variables were created by us. Check out to see more details on how we clustered the images by their primary color and style. 
+
 ### Style
 In order to determine the style of an image, we decided to look at three features related to the
 image’s HSV values: value mean, saturation mean, and warmth, defined below.
