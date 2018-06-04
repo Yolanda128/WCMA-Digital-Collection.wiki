@@ -6,7 +6,7 @@ Typically, art historians and curators define dis(similarity) between artworks b
 We present four new ways of thinking of dissimilarity between artworks (we refer to these as feature sets):
 
 1. **Complexity**: a combined measure of the variation of hue, luminosity, saturation,etc.
-2. **Personality**: a combine measure of the dominance of warm colors, average value/saturation, etc. 
+2. **Style/Personality**: a combine measure of the dominance of warm colors, average value/saturation, etc. 
 3. **Centrality**: whether or not there is a central object in the image or if there is some kind of framing in the image.
 4. **Color**: whether or not 40 percent or more of the pixels in an image are primarily of one color (red, orange, yellow, green, blue, purple, black, white, or gray). If not, then we categorize the image as “colorful”. Otherwise, the variable takes the name of the primary color.
 
@@ -144,7 +144,7 @@ complex one perceives each one to be. We use letters to represent each composite
 in the parenthesis represents the size of the cluster. For example, A (114) means that composite
 A is composed of 114 images.
 Figure 5: Composite Images for "Complexity" Feature Set
-### Clustering by "Personality"
+### Clustering by "Personality/Style"
 As we can see from the composite images(See Figure 6), each one has a different “personality” to
 it. For instance, composite E appears to be more gloomy than composite D.
 Figure 6: Composite Images for "Personality" Feature Set
