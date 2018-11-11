@@ -9,6 +9,7 @@ would give them recommendations from the WCMA collection based on their preferen
 way, a user can ideally identify the pieces that they like without having to look through the entire
 collection.
 
+![](https://raw.githubusercontent.com/Yolanda128/wcma_digital_collection/master/wiki_images/ShowCase.png)
 ## How To Use
 Our shinyApp seeks to recommend pieces in the WMCA collection based on the user’s preferences.
 First, the user is asked to select a type of art, which includes the physical medium, such as
@@ -57,6 +58,8 @@ one color, then we put the image in the group corresponding to the color. Otherw
 into a group called “mixed colors”, which means that the image is diverse in color. The images
 corresponding to each color is a composite of all the images in that color group. For example, the
 image corresponding to “purple” is a composite image of all the images in the purple group.
+
+![](https://raw.githubusercontent.com/Yolanda128/wcma_digital_collection/master/wiki_images/Clustering%20by%20Color.png)
 
 ## Making Recommendations
 Each of the three inputs (style, color, type) filter out pieces from the collection, such that after
